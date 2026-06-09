@@ -1,0 +1,44 @@
+Data Usage V2 - if we give a new number to check the data usage - I wasn't able to verify your account details at the moment. Please try again later and I'll be happy to help you check your data balance. because the number we first entered getting looped again and again its not taking the number that we enter currently
+
+After giving a wrong number I don't recognize your account type - after that its not asking for a correct number - after if we enter the correct number - Escalation AOP
+
+If one transaction fails everything is getting failed
+
+So if one number is given its not asking for another number its prompting details to the same number its not asking for a new number even though its a different transaction in the same page
+
+Even if two numbers given - if we do a new transaction it prompts the details of the last used number its not asking whether to select from two and not asking for a new account number
+in this case we have to give the number with that transaction ex - (check my balance 0767729911)
+
+So i opened a new message and asked to show data it didn't asked me for a account number it just gave me details of the number i entered first 
+
+After checking the data usage there is a function to see a detailed view of the data usage so if we check that and then ask for a new transaction it asks for a new account number 
+
+If we enter a wrong number ex - check data usage 076772991 - I don't recognize your account type and then again if we give ex - check my data balance to 0767729911(the right number)
+- I don't recognize your account type reason the first number gets saved to the current_contact_number and current_account_number after asking - check balance to 0767729911 - current_account_number changes to 0767729911 but current_contact_number remains same as the wrong number
+
+
+check data balance 0767729911 - I can help you check your data balance for 0767729911!
+To verify your account, I've sent an OTP to your mobile number. Please share the OTP you received so I can proceed with checking your balance. so the thing here is i have asked for data balance it show the details it does not need to get verified but its asking for verification 
+
+
+after checking the data balance correctly for the next treansaction if the number is wrong but its slightly matches the last number ex - 0767729911 = 07677299111 it takes the second number has same to the first number so it does not prompt an error it gives the data usage for the last data 
+
+
+First check - check data balance 0767729911 - I can help you check your data balance for 0767729911!It looks like the OTP you provided isn't valid. Could you please double-check the OTP you received and try again?
+Second check - I can help you check your data balance for 0767729911!It looks like the OTP you provided isn't valid. Could you please double-check the OTP you received and try again?
+if the first question asked get wrong if the second question slightly matches the first question it gets the answer of the first
+
+First check - I can help you check your data balance for 0767729911!It looks like the OTP you provided isn't valid. Could you please double-check the OTP you received and try again?
+Second check - data usage
+In this it shows the data usage for the first number which was given in the check data balance in data usage it shows a more detailed usage than the check data balance
+Third check - check my data balance
+in this it shows the data balance of this 
+
+check data balance 0767729911
+I can help you check your data balance for 0767729911.
+To verify your account, I've sent an OTP to your mobile number. Please share the OTP you received so I can proceed with checking your balance. but no OTP is provided in this case
+
+
+
+
+
